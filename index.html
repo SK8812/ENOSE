@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 Fixers - E-Nose Project</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      color: white;
+      background: radial-gradient(circle at top, #000428, #004e92);
+      overflow-x: hidden;
+      animation: bgPulse 8s infinite alternate;
+    }
+    @keyframes bgPulse {
+      from { background-color: #000428; }
+      to { background-color: #004e92; }
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      animation: glow 2s infinite alternate;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00e6ff, 0 0 20px #00e6ff; }
+      to { text-shadow: 0 0 30px #00e6ff, 0 0 60px #00e6ff; }
+    }
+    .logo {
+      font-size: 4em;
+      font-weight: bold;
+      color: #00e6ff;
+    }
+    .team {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    .member {
+      background: rgba(0, 0, 0, 0.5);
+      border: 2px solid #00e6ff;
+      border-radius: 15px;
+      padding: 20px;
+      width: 220px;
+      text-align: center;
+      transition: 0.4s;
+      box-shadow: 0 0 15px #00e6ff;
+    }
+    .member:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px #00e6ff, 0 0 50px #00e6ff;
+    }
+    .name {
+      font-size: 1.5em;
+      font-weight: bold;
+      color: #00e6ff;
+    }
+    .role {
+      color: #fff;
+      font-style: italic;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+    .btn {
+      display: block;
+      margin: 40px auto;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      color: white;
+      background: linear-gradient(45deg, #00e6ff, #0072ff);
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 0 20px #00e6ff;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: linear-gradient(45deg, #0072ff, #00e6ff);
+      box-shadow: 0 0 30px #00e6ff;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">404</div>
+    <h1>👾 404 Fixers 👾</h1>
+    <p>WE ARE KNOWN FOR HANDLING ERRORS</p>
+  </header>
+
+  <main class="team">
+    <section class="member">
+      <div class="name">Abi Deepthi</div>
+      <p class="role">Team Leader</p>
+    </section>
+    <section class="member">
+      <div class="name">Rackshana</div>
+      <p class="role">Task Executor</p>
+    </section>
+    <section class="member">
+      <div class="name">SK</div>
+      <p class="role">Web Master</p>
+    </section>
+    <section class="member">
+      <div class="name">Vishaal Hariharan</div>
+      <p class="role">Designer</p>
+    </section>
+    <section class="member">
+      <div class="name">Rasheeth Ahamath</div>
+      <p class="role">Financial Manager</p>
+    </section>
+    <section class="member">
+      <div class="name">Ahamed Affiq</div>
+      <p class="role">Recorder</p>
+    </section>
+  </main>
+
+  <a href="project.html" class="btn">Go to Project Page 🚀</a>
+
+  <footer>© 404 Fixers</footer>
+</body>
+</html>
